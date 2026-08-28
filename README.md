@@ -1,3 +1,5 @@
+
+
 # LYC Music Player
 
 一个基于 Fabric 的 Minecraft 音乐播放器模组，支持在线搜索和播放音乐。
@@ -55,7 +57,7 @@
 ```bash
 # 克隆仓库
 git clone https://github.com/fellrain/lyc_music_player.git
-cd LYC-Music-Player
+cd lyc_music_player
 
 # 构建项目
 ./gradlew build
